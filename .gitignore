@@ -1,0 +1,23 @@
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Next
+node_modules/
+.next/
+
+# Logs
+*.log
+pnpm-debug.log*
+npm-debug.log*
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Build / generated outputs
+outputs/
